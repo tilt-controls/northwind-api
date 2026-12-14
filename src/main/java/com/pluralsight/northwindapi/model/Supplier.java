@@ -5,76 +5,76 @@ import jakarta.persistence.*;
 
 @Entity
 @Table(name = "Suppliers")
-public class Suppliers {
+public class Supplier {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "SupplierID")
-    private Integer SupplierID;
+    private Integer supplierID;
 
 
     @Column(name = "CompanyName")
-    private String CompanyName;
+    private String companyName;
 
     @Column(name = "ContactName")
-    private String ContactName;
+    private String contactName;
 
     @Column(name = "City")
-    private String City;
+    private String city;
 
     @Column(name = "Country")
-    private String Country;
+    private String country;
 
     @Column(name = "Phone")
-    private String Phone;
+    private String phone;
 
-    public Suppliers() {
+    public Supplier() {
     }
 
     public Integer getSupplierID() {
-        return SupplierID;
+        return supplierID;
     }
 
     public void setSupplierID(Integer supplierID) {
-        SupplierID = supplierID;
+        this.supplierID = supplierID;
     }
 
     public String getCompanyName() {
-        return CompanyName;
+        return companyName;
     }
 
     public void setCompanyName(String companyName) {
-        CompanyName = companyName;
+        this.companyName = companyName;
     }
 
     public String getContactName() {
-        return ContactName;
+        return contactName;
     }
 
     public void setContactName(String contactName) {
-        ContactName = contactName;
+        this.contactName = contactName;
     }
 
     public String getCity() {
-        return City;
+        return city;
     }
 
     public void setCity(String city) {
-        City = city;
+        this.city = city;
     }
 
     public String getCountry() {
-        return Country;
+        return country;
     }
 
     public void setCountry(String country) {
-        Country = country;
+        this.country = country;
     }
 
     public String getPhone() {
-        return Phone;
+        return phone;
     }
 
     public void setPhone(String phone) {
-        Phone = phone;
+        this.phone = phone;
     }
 }
