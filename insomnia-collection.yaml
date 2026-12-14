@@ -1,0 +1,94 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Northwind API
+meta:
+  id: wrk_ac3d01891fb64a70b996334a1a5ba59e
+  created: 1797020851964
+  modified: 1797276901859
+  description: ""
+collection:
+  - url: http://localhost:8080/api/products
+    name: All Products
+    meta:
+      id: req_fcf6ec88fab84ffb8c47097e49b4841b
+      created: 1797020855459
+      modified: 1797020873840
+      isPrivate: false
+      description: ""
+      sortKey: -1797020855459
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/2
+    name: Product 2
+    meta:
+      id: req_92a1ba2eadba4feb9211210b5b78cbfc
+      created: 1797020865187
+      modified: 1797020887990
+      isPrivate: false
+      description: ""
+      sortKey: -1797020865187
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/99
+    name: Out of Bounds Product
+    meta:
+      id: req_c7a775195dcd48d8a28483d2bfff3267
+      created: 1797020890636
+      modified: 1797020904407
+      isPrivate: false
+      description: ""
+      sortKey: -1797020890636
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: Add New User
+    meta:
+      id: req_f20b046bd5ec436a843c57ded161ceba
+      created: 1797020919457
+      modified: 1797025861550
+      isPrivate: false
+      description: ""
+      sortKey: -1797020919457
+    method: POST
+    body:
+      mimeType: application/json
+      text: '{ "productName": "Mishi Kobe Niku", "unitPrice": 97.00 }'
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_84b8535e8455431c5af00f89e1bad742f1d6180b
+    created: 1797020851969
+    modified: 1797020851969
+    isPrivate: false
