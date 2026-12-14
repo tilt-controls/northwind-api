@@ -85,6 +85,60 @@ collection:
         send: true
         store: true
       rebuildPath: true
+  - url: http://localhost:8080/api/suppliers
+    name: All Suppliers
+    meta:
+      id: req_f8f2d16ecb944f8a9338bd16bac3f0ae
+      created: 1797279204274
+      modified: 1797279222314
+      isPrivate: false
+      description: ""
+      sortKey: -1797279204274
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers/2
+    name: Supplier 2
+    meta:
+      id: req_9b8f73c44a0443adbdaad607419ee942
+      created: 1797279245651
+      modified: 1797279272536
+      isPrivate: false
+      description: ""
+      sortKey: -1797279245651
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers/999
+    name: Out of Bounds Supplier
+    meta:
+      id: req_e678c0c35bbf469aa8965694a2050a9e
+      created: 1797279278168
+      modified: 1797279308478
+      isPrivate: false
+      description: ""
+      sortKey: -1797279278168
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
 environments:
   name: Base Environment
   meta:
