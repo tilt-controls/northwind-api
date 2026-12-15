@@ -21,5 +21,18 @@ public class ProductService {
     public Optional<Product> getProductById(Integer id) {
         return productRepository.findById(id);
     }
+    public Product saveProduct(Product product) {
+        return productRepository.save(product);
+    }
+    public boolean productExists(Integer id) {
+        return productRepository.existsById(id);
+    }
+    public Product updateProduct(Integer id, Product product) {
+        product.setProductId(id);
+        return productRepository.save(product);
+    }
+    public void deleteProduct(Integer id) {
+        productRepository.deleteById(id);
+    }
 
 }
