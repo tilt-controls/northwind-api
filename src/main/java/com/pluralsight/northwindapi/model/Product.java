@@ -9,7 +9,7 @@ public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "ProductID")
-    private Integer productID;
+    private Integer productId;
 
     @Column(name = "ProductName")
     private String productName;
@@ -18,7 +18,7 @@ public class Product {
     BigDecimal unitPrice;
 
     @Column(name = "CategoryID")
-    private Integer categoryID;
+    private Integer categoryId;
 
     @Column(name = "UnitsInStock")
     private Integer unitsInStock;
@@ -26,12 +26,12 @@ public class Product {
     public Product() {
     }
 
-    public Integer getCategoryID() {
-        return categoryID;
+    public Integer getCategoryId() {
+        return categoryId;
     }
 
-    public void setCategoryID(Integer categoryID) {
-        this.categoryID = categoryID;
+    public void setCategoryId(Integer categoryId) {
+        this.categoryId = categoryId;
     }
 
     public Integer getUnitsInStock() {
@@ -42,12 +42,12 @@ public class Product {
         this.unitsInStock = unitsInStock;
     }
 
-    public Integer getProductID() {
-        return productID;
+    public Integer getProductId() {
+        return productId;
     }
 
-    public void setProductID(Integer productID) {
-        this.productID = productID;
+    public void setProductId(Integer productId) {
+        this.productId = productId;
     }
 
     public String getProductName() {

@@ -9,7 +9,7 @@ public class Supplier {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "SupplierID")
-    private Integer supplierID;
+    private Integer supplierId;
 
 
     @Column(name = "CompanyName")
@@ -30,12 +30,12 @@ public class Supplier {
     public Supplier() {
     }
 
-    public Integer getSupplierID() {
-        return supplierID;
+    public Integer getSupplierId() {
+        return supplierId;
     }
 
-    public void setSupplierID(Integer supplierID) {
-        this.supplierID = supplierID;
+    public void setSupplierId(Integer supplierId) {
+        this.supplierId = supplierId;
     }
 
     public String getCompanyName() {
