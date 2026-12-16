@@ -35,4 +35,11 @@ public class ProductService {
         productRepository.deleteById(id);
     }
 
+    public List<Product> searchByProductName(String productName) {
+        return productRepository.findByProductNameContainingIgnoreCase(productName);
+    }
+
+    public List<Product> getProductsByCategory(Integer categoryId) {
+        return productRepository.findByCategoryId(categoryId);
+    }
 }

@@ -21,6 +21,7 @@ public class ProductController {
     public List<Product> getAllProducts(){
         return productService.getAllProducts();
     }
+
     @GetMapping("/{id}")
     public ResponseEntity<Product> getProductById(@PathVariable Integer id){
         Optional<Product> product = productService.getProductById(id);
@@ -52,6 +53,16 @@ public class ProductController {
         }
         productService.deleteProduct(id);
         return ResponseEntity.noContent().build();
+    }
+
+    @GetMapping("/search")
+    public List<Product> searchProducts(@RequestParam String productName){
+        return productService.searchByProductName(productName);
+    }
+
+    @GetMapping("/category/{categoryId}")
+    public List<Product> getProductsByCategory(@PathVariable Integer categoryId){
+        return productService.getProductsByCategory(categoryId);
     }
 }
 
